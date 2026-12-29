@@ -1,0 +1,6 @@
+{
+  "name": "RouteMate",
+  "description": "Student carpooling and campus commute platform with verified university accounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
